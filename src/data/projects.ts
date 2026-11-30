@@ -11,7 +11,7 @@ export interface ProjectNarrative {
 }
 
 export interface ProjectMedia {
-  type: 'image' | 'video';
+  type: 'image' | 'video' | 'pdf';
   url: string;
   title: string;
   caption?: string;
@@ -135,6 +135,151 @@ export const projectsData: ProjectItem[] = [
         url: '/media/projects/tatu-city-link-grid-tied/inverters-4-5-6-operation.mp4',
         title: 'Inverters 4, 5 & 6 Operational Telemetry',
         caption: 'Field video showing live operational status, synchronized grid feed-in, and monitoring telemetry for inverter bank 4–6.',
+      },
+    ],
+  },
+  {
+    id: 'pcea-evergreen-church-runda',
+    title: 'PCEA Evergreen Church Runda Solar PV & Energy Storage System',
+    client: 'PCEA Evergreen Church Runda',
+    category: 'C&I Solar & BESS',
+    location: 'Runda, Nairobi, Kenya',
+    period: 'November 2026',
+    pvArray: '36.92 kWp DC (52 × 710 W Bifacial Solar Modules)',
+    inverterCapacity: '48 kW AC (4 × 12 kW Growatt Hybrid Inverters in Parallel)',
+    inverterBrand: 'Growatt',
+    dcArchitecture: 'High-yield bifacial array with dedicated DC combiner boxes, SPDs, and synchronized parallel inverter bus',
+    batteryStorage: '80 kWh LiFePO4 (5 × 16 kWh LiFePO4 Battery Banks in Parallel)',
+    status: 'Completed',
+    employerContractor: 'Voltifix New Energy SEZ Limited',
+    technologies: [
+      'Growatt 12 kW Hybrid Inverters (×4)',
+      '710 W Bifacial Panels (×52)',
+      '16 kWh LiFePO4 Batteries (×5)',
+      'Parallel Inverter Synchronization',
+      '80 kWh BESS Storage',
+      'AC/DC Distribution & SPDs',
+      'Smart Remote Telemetry',
+    ],
+    summary:
+      'Engineered a 36.92 kWp commercial-grade solar PV installation with 48 kW synchronized hybrid inverter capacity and 80 kWh LiFePO4 energy storage for PCEA Evergreen Church in Runda, Nairobi. Designed to supply continuous, reliable power for sanctuary services, audio/visual broadcast systems, administrative facilities, and security infrastructure while insulating the church against grid outages and high retail tariffs.',
+    narrative: {
+      challenge:
+        'PCEA Evergreen Church in Runda faced escalating utility electricity tariffs and intermittent grid disruptions that threatened high-profile weekend worship services, audiovisual broadcasts, administrative operations, and parish facilities.',
+      solution:
+        'Designed and installed a high-capacity clean energy microgrid comprising 52 × 710 W bifacial modules (36.92 kWp), four synchronized 12 kW Growatt hybrid inverters delivering 48 kW continuous AC capacity, and five 16 kWh LiFePO4 battery banks (80 kWh total) with automatic sub-second failover.',
+      impact:
+        'Dramatically decreased recurring utility power bills, eliminated generator diesel noise and fuel costs during services, delivered 80 kWh of silent, dependable battery backup, and established continuous cloud-based telemetry for power monitoring.',
+    },
+    responsibilities: [
+      'Conducted institutional energy audit, load profiling, and single-line diagram (SLD) layout for church sanctuary and administrative blocks.',
+      'Sized and installed 52 high-output 710 W bifacial panels to leverage direct sunlight and surface albedo reflections.',
+      'Mounted, interconnected, and synchronized four 12 kW Growatt hybrid inverters in parallel communication.',
+      'Installed and calibrated five 16 kWh LiFePO4 battery racks (80 kWh total) with BMS balancing and rapid DC circuit protection.',
+      'Executed pre-commissioning safety checks, ground loop resistance measurements, and client training on remote monitoring.',
+    ],
+    keyHighlights: [
+      '36.92 kWp DC solar array utilizing 52 high-efficiency 710 W bifacial modules',
+      '48 kW AC synchronized power output from four paralleled 12 kW Growatt hybrid inverters',
+      '80 kWh LiFePO4 battery energy storage bank for long-duration backup during grid outages',
+      'Automated transfer switching safeguarding sensitive broadcast audio and lighting consoles',
+    ],
+    imagePlaceholder: '/images/projects/pcea-evergreen-church.jpg',
+    coverImage: '/media/projects/pcea-evergreen-church-runda/Inverter & Battery View.jpeg',
+    media: [
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/Inverter & Battery View.jpeg',
+        title: 'Growatt Inverter Bank & 80 kWh LiFePO4 Storage',
+        caption: 'Four paralleled 12 kW Growatt hybrid inverters synchronized alongside five 16 kWh LiFePO4 battery banks (80 kWh total) with DC isolators and protection switchgear.',
+      },
+    ],
+  },
+  {
+    id: 'mr-simon-oaklands',
+    title: 'Mr. Simon Oaklands Residence Hybrid Solar PV & Storage System',
+    client: 'Mr. Simon',
+    category: 'Residential Hybrid',
+    location: 'Oaklands, Kiambu County, Kenya',
+    period: 'November 2026',
+    pvArray: '16.38 kWp DC (36 × 455 W Monocrystalline Panels)',
+    inverterCapacity: '15 kW AC (1 × 15 kW Growatt Hybrid Inverter)',
+    inverterBrand: 'Growatt',
+    dcArchitecture: 'Pitched rooftop mounting with dual MPPT stringing, integrated DC isolators, and Type II surge protection',
+    batteryStorage: '16 kWh LiFePO4 (1 × 16 kWh LiFePO4 Battery Pack)',
+    status: 'Completed',
+    employerContractor: 'Voltifix New Energy SEZ Limited',
+    technologies: [
+      'Growatt 15 kW Hybrid Inverter',
+      '455 W Mono PV Modules (×36)',
+      '16 kWh LiFePO4 Storage',
+      'Dual MPPT Optimization',
+      'Type II DC/AC SPDs',
+      'Rooftop Rail Clamping',
+      'Wi-Fi Smart Telemetry',
+    ],
+    summary:
+      'Engineered and commissioned a 16.38 kWp residential hybrid solar PV array and 16 kWh LiFePO4 storage system for Mr. Simon at Oaklands, Kiambu County. Powered by a 15 kW Growatt hybrid inverter to drastically offset grid consumption for high-demand residential appliances and borehole pumping, delivering resilient, instant failover during utility disruptions.',
+    narrative: {
+      challenge:
+        'Frequent localized grid blackouts and high domestic electricity tariffs in Oaklands disrupted household appliances, borehole water pumping, and security systems, requiring a reliable residential solar and battery storage system.',
+      solution:
+        'Engineered and installed a 16.38 kWp rooftop solar array comprising 36 high-efficiency 455 W monocrystalline panels, coupled to a 15 kW Growatt hybrid inverter and a 16 kWh LiFePO4 battery pack with intelligent battery management.',
+      impact:
+        'Cut domestic grid consumption substantially, provided seamless backup during power interruptions for critical household loads and water pumping, and enabled real-time mobile app tracking of system metrics and battery charge status.',
+    },
+    responsibilities: [
+      'Engineered dual MPPT string configuration to optimize energy harvest across distinct roof pitches.',
+      'Mounted and secured 36 × 455 W solar panels onto pitched roof trusses with weather-sealed clamping fixtures.',
+      'Installed and commissioned the 15 kW Growatt hybrid inverter and AC/DC protection enclosures.',
+      'Terminated and configured the 16 kWh LiFePO4 battery bank with dedicated high-speed DC circuit breakers and BMS communication.',
+      'Performed earthing loop verification, insulation resistance testing, and commissioned client mobile monitoring application.',
+    ],
+    keyHighlights: [
+      '16.38 kWp DC solar generation from 36 monocrystalline 455 W panels offsetting heavy domestic electrical loads',
+      '15 kW Growatt hybrid inverter delivering robust surge capacity for borehole pump and appliance motor starts',
+      '16 kWh LiFePO4 battery storage providing reliable overnight power and seamless outage protection',
+      'Dual MPPT architecture maximizing daily energy harvest across pitched roof orientations',
+    ],
+    imagePlaceholder: '/images/projects/simon-oaklands.jpg',
+    coverImage: '/media/projects/mr-simon-oaklands/Front rooftop view.jpeg',
+    schematicUrl: '/media/projects/mr-simon-oaklands/Simon Panels Top view.png',
+    media: [
+      {
+        type: 'image',
+        url: '/media/projects/mr-simon-oaklands/Front rooftop view.jpeg',
+        title: 'Rooftop PV Array – Front View',
+        caption: 'Front elevation showing 36 × 455 W monocrystalline panels clamped on pitched roof trusses at Oaklands Residence.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/mr-simon-oaklands/Back rooftop view.jpeg',
+        title: 'Rooftop PV Array – Back View',
+        caption: 'Rear elevation of the rooftop array showing module rail alignment, mid-clamp spacing, and cable management runs.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/mr-simon-oaklands/Inverter & Battery.jpeg',
+        title: '15 kW Growatt Inverter & 16 kWh LiFePO4 Battery',
+        caption: 'Wall-mounted 15 kW Growatt hybrid inverter paired with 16 kWh LiFePO4 battery pack, DC isolators, and AC distribution protection.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/mr-simon-oaklands/Lighting arrestor.jpeg',
+        title: 'Lightning Arrestor & Earthing System',
+        caption: 'Installed lightning arrestor mast and equipotential bonding earthing infrastructure protecting the rooftop array and inverter system.',
+      },
+      {
+        type: 'video',
+        url: '/media/projects/mr-simon-oaklands/Panel Layout.mp4',
+        title: 'Rooftop Panel Layout Walkthrough',
+        caption: 'On-site video walkthrough of the completed 36-panel rooftop installation at Oaklands, showcasing string runs and mounting detail.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/mr-simon-oaklands/Simon Panels Top view.png',
+        title: 'Simon Residence 36-Panel Rooftop Layout CAD Plan',
+        caption: 'Detailed structural CAD schematic detailing 36 × 455 W monocrystalline solar module layout, roof truss purlin mounting, and string orientations.',
       },
     ],
   },
@@ -673,6 +818,12 @@ export const projectsData: ProjectItem[] = [
       },
       {
         type: 'image',
+        url: '/media/projects/mrs-catherine-garden-city/Catherine inverter & Battery.jpg',
+        title: '12 kW Hybrid Inverter & 16 kWh Battery Bank',
+        caption: 'Mounted 12 kW hybrid inverter paired with 16 kWh LiFePO4 battery storage, DC isolator, and distribution protection.',
+      },
+      {
+        type: 'image',
         url: '/media/projects/mrs-catherine-garden-city/Front View of Panel Structure Design.png',
         title: 'Panel Mounting Structure Engineering Drawing (Front Elevation)',
         caption: 'Structural engineering CAD schematic showing panel tilt angle, rail mounting spacing, and roof fixing points.',
@@ -862,6 +1013,12 @@ export const projectsData: ProjectItem[] = [
         url: '/media/projects/willis-auto-spa-hybrid/Panel Structure 2 View.jpg',
         title: 'Canopy Array Alignment & Clamping',
         caption: 'Angled view of 15.47 kWp PV array detailing rail mounting, end clamps, and weather-tight DC conduit routing.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/willis-auto-spa-hybrid/Willis Inverters.jpg',
+        title: '3 × 12 kW Parallel Hybrid Inverter Bank',
+        caption: 'Three synchronized 12 kW hybrid inverters with dedicated sub-distribution boards and surge protection.',
       },
     ],
   },
