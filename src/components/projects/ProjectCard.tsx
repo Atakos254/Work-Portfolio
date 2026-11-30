@@ -94,7 +94,16 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({ project, index = 0, on
             src={project.coverImage}
             alt={project.title}
             style={project.coverImagePosition ? { objectPosition: project.coverImagePosition } : undefined}
-            className="w-full h-full object-cover group-hover/media:scale-105 transition-transform duration-500"
+            className={clsx(
+              "w-full h-full transition-transform duration-500",
+              project.coverImage.toLowerCase().includes('dashboard') ||
+              project.coverImage.toLowerCase().includes('trend') ||
+              project.coverImage.toLowerCase().includes('design') ||
+              project.coverImage.toLowerCase().includes('schematic') ||
+              project.coverImage.toLowerCase().includes('cad')
+                ? "object-contain p-3 bg-neutral-950 group-hover/media:scale-105"
+                : "object-cover group-hover/media:scale-105"
+            )}
             onError={e => {
               e.currentTarget.style.display = 'none';
               const fb = e.currentTarget.parentElement?.querySelector('.card-fallback');

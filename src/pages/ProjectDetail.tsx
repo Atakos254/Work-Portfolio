@@ -261,7 +261,18 @@ const ProjectDetail: React.FC = () => {
                         <img
                           src={encodeURI(item.url)}
                           alt={item.title}
-                          className="w-full h-full object-cover group-hover/item:scale-105 transition-transform duration-300"
+                          className={clsx(
+                            'w-full h-full transition-transform duration-300',
+                            item.url.toLowerCase().includes('design') ||
+                            item.url.toLowerCase().includes('cad') ||
+                            item.url.toLowerCase().includes('schematic') ||
+                            item.url.toLowerCase().includes('diagram') ||
+                            item.url.toLowerCase().includes('trend') ||
+                            item.url.toLowerCase().includes('dashboard') ||
+                            item.url.toLowerCase().includes('drawing')
+                              ? 'object-contain p-2 bg-neutral-950 group-hover/item:scale-105'
+                              : 'object-cover group-hover/item:scale-105'
+                          )}
                           onError={e => {
                             e.currentTarget.style.display = 'none';
                             const fb = e.currentTarget.parentElement?.querySelector('.detail-media-fallback');
