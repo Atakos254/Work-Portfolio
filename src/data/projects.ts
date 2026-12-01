@@ -193,6 +193,36 @@ export const projectsData: ProjectItem[] = [
         title: 'Growatt Inverter Bank & 80 kWh LiFePO4 Storage',
         caption: 'Four paralleled 12 kW Growatt hybrid inverters synchronized alongside five 16 kWh LiFePO4 battery banks (80 kWh total) with DC isolators and protection switchgear.',
       },
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/Panel aerial view.jpeg',
+        title: 'Curved Rooftop Bifacial Solar Array',
+        caption: 'Aerial view of high-efficiency 710 W bifacial modules contoured cleanly across the arched church sanctuary roof.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/Panel top view.jpeg',
+        title: 'Flat Roof Deck PV Array Overview',
+        caption: 'Close-up top perspective of the 710 W solar module rows mounted on concrete-ballasted aluminum rails across the tiled roof terrace.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/Panel Side view.jpeg',
+        title: 'Ballasted Rooftop Mounting & Tilt Profile',
+        caption: 'Side elevation detailing non-penetrating concrete ballast footers, structural aluminum rails, and inter-row spacing.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/ATS.jpeg',
+        title: '125 A 3-Phase Automatic Transfer Switch (ATS)',
+        caption: 'Four-pole 125 A Automatic Transfer Switching cabinet wired with color-coded 3-phase lugs for seamless automated failover.',
+      },
+      {
+        type: 'image',
+        url: '/media/projects/pcea-evergreen-church-runda/Y shaped security light.jpeg',
+        title: 'Standalone Y-Shaped Solar Compound Security Light',
+        caption: 'Architectural dual-arm Y-shaped solar LED street and perimeter security light installed on the church sanctuary grounds.',
+      },
     ],
   },
   {
